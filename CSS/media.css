@@ -1,0 +1,335 @@
+
+/* Extra Large devices (large desktops, 1200px and up) */
+@media (max-width: 1199px) {
+  .name-meal {
+    font-size: 32px;
+  }
+  
+  .custom-tabs .nav-link {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 991px) {
+  .container-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: minmax(100px, auto);
+    grid-template-areas:
+      "container-for-image"
+      "container-for-Dinner"
+      "container-for-Dinner"
+      "container-for-Dinner";
+  }
+  
+  .change-nav .title .head {
+    font-size: 1.25rem;
+  }
+  
+  .change-nav .title .foot {
+    font-size: 11px;
+  }
+  
+  .name-meal {
+    font-size: 28px;
+  }
+  
+  .container-for-Dinner p {
+    font-size: 1rem;
+  }
+  
+  .custom-tabs .nav-link {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+  
+  .custom-tabs .nav-link i {
+    font-size: 1em;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (max-width: 767px) {
+  #main-section {
+    padding-block: 15px;
+    padding-inline: 15px;
+  }
+  
+  .change-nav .title .head {
+    font-size: 1.1rem;
+  }
+  
+  .change-nav .title .foot {
+    font-size: 10px;
+  }
+  
+  .name-meal {
+    font-size: 24px;
+  }
+  
+  .container-for-Dinner p {
+    font-size: 0.95rem;
+  }
+  
+  .rate .review {
+    font-size: 0.75rem;
+  }
+  
+  .rate .fs-6 {
+    font-size: 0.875rem !important;
+  }
+  
+  .prep-time {
+    font-size: 0.75rem;
+  }
+  
+  .for-info span span:not(.prep-time) {
+    font-size: 0.875rem;
+  }
+  
+  .custom-tabs {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  
+  .custom-tabs .nav-link {
+    padding: 8px 12px;
+    font-size: 12px;
+    margin-right: 0;
+    flex: 1 1 45%;
+  }
+  
+  .inner-ingradient ul li,
+  .inner-instructions ul li {
+    font-size: 0.9rem;
+  }
+  
+  .nutriton-type {
+    font-size: 14px;
+  }
+  
+  .nutriton-count {
+    font-size: 18px !important;
+  }
+  
+  .alert-content h6 {
+    font-size: 14px;
+  }
+  
+  .alert-content p {
+    font-size: 13px;
+  }
+  
+  .recipe-button {
+    font-size: 15px;
+    padding: 12px 24px;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 576px) {
+  #main-section {
+    padding-block: 10px;
+    padding-inline: 10px;
+  }
+
+  .container-grid {
+    grid-template-rows: 250px auto;
+  }
+  
+  .change-nav .for-icon .icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .change-nav .title .head {
+    font-size: 1rem;
+  }
+  
+  .change-nav .title .foot {
+    font-size: 9px;
+  }
+  
+  .change-nav ul li span:not(.for-img) i {
+    font-size: 1rem;
+  }
+  
+  .change-nav .for-img {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .name-meal {
+    font-size: 20px;
+  }
+  
+  .container-for-Dinner p {
+    font-size: 0.875rem;
+  }
+  
+  .level-countery {
+    font-size: 10px;
+  }
+  
+  .icon-title .icon {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .rate {
+    padding: 8px 12px !important;
+  }
+  
+  .rate .fs-6 {
+    font-size: 0.75rem !important;
+  }
+  
+  .rate .review {
+    font-size: 0.65rem;
+    display: none;
+  }
+  
+  .for-info {
+    padding: 12px !important;
+  }
+  
+  .for-info i {
+    font-size: 1.25rem !important;
+  }
+  
+  .prep-time {
+    font-size: 0.65rem;
+  }
+  
+  .for-info .fw-bold {
+    font-size: 0.875rem;
+  }
+  
+  .custom-tabs .nav-link {
+    padding: 8px 10px;
+    font-size: 11px;
+    flex: 1 1 48%;
+  }
+  
+  .custom-tabs .nav-link i {
+    display: none;
+  }
+  
+  .tab-pane .inner-ingradient {
+    height: 350px;
+  }
+  
+  .inner-instructions {
+    height: 350px;
+  }
+  
+  .inner-nutrition {
+    height: 350px;
+  }
+  
+  .inner-ingradient ul li {
+    font-size: 0.85rem;
+    margin-top: 20px;
+  }
+  
+  .inner-ingradient ul li .number {
+    width: 22px;
+    height: 22px;
+    font-size: 0.75rem;
+  }
+  
+  .inner-instructions ul li {
+    font-size: 0.85rem;
+    margin-top: 20px;
+  }
+  
+  .inner-instructions ul li .number {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+  
+  .inner-nutrition .icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .nutriton-type {
+    font-size: 13px;
+  }
+  
+  .nutriton-count {
+    font-size: 16px !important;
+  }
+  
+  .alert-prep-time {
+    padding: 12px 8px !important;
+  }
+  
+  .alert-content h6 {
+    font-size: 13px;
+  }
+  
+  .alert-content p {
+    font-size: 12px;
+  }
+  
+  .card-inner-nutr p {
+    font-size: 0.85rem;
+  }
+  
+  .recipe-button {
+    font-size: 14px;
+    padding: 10px 20px;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Extra small devices (phones, less than 400px) */
+@media (max-width: 399px) {
+  .change-nav .title .head {
+    font-size: 0.9rem;
+  }
+  
+  .change-nav .title .foot {
+    font-size: 8px;
+  }
+  
+  .name-meal {
+    font-size: 18px;
+  }
+  
+  .container-for-Dinner p {
+    font-size: 0.8rem;
+  }
+  
+  .custom-tabs .nav-link {
+    font-size: 10px;
+    padding: 6px 8px;
+  }
+  
+  .inner-ingradient ul li,
+  .inner-instructions ul li {
+    font-size: 0.8rem;
+  }
+  
+  .nutriton-type {
+    font-size: 12px;
+  }
+  
+  .nutriton-count {
+    font-size: 14px !important;
+  }
+  
+  .recipe-button {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+}
